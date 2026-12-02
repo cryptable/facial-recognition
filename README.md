@@ -146,7 +146,7 @@ cd double-take
 sudo docker compose up
 ```
 
-You can now go to Double Take: http://<host ip address>:3000/config to configure it:
+You can now go to Double Take: http://\[guest ip address\]:3000/config to configure it:
 
 ```
 mqtt:
