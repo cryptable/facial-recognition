@@ -123,7 +123,7 @@ cd frigate
 sudo docker compose up
 ```
 
-Frigate is now accessible through URL http://<IP>:5000
+Frigate is now accessible through URL http://\[guest ip address\]:5000
 
 Ssh into the guest from a third terminal to start CompreFace:
 
@@ -132,7 +132,7 @@ cd compreface
 sudo docker compose up
 ```
 
-CompreFace is availabe on http://\[host ip address\]:8000, login and request an API key.
+CompreFace is availabe on http://\[guest ip address\]:8000, login and request an API key.
 
 Username: **face.recognition@support.com**
 
