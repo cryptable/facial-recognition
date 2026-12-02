@@ -132,7 +132,7 @@ cd compreface
 sudo docker compose up
 ```
 
-CompreFace is availabe on http://<host ip address>:8000, login and request an API key.
+CompreFace is availabe on http://\[host ip address\]:8000, login and request an API key.
 
 Username: **face.recognition@support.com**
 
