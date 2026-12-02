@@ -132,7 +132,12 @@ cd compreface
 sudo docker compose up
 ```
 
-CompreFace is availabe on http://<host ip address>:8000, create an account and an API key.
+CompreFace is availabe on http://<host ip address>:8000, login and request an API key.
+
+Username: **face.recognition@support.com**
+
+Password: **support33**
+
 
 Ssh into the guest from a fourth terminal to start DoubleTake:
 
