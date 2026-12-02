@@ -148,6 +148,21 @@ sudo docker compose up
 
 You can now go to Double Take: http://\[guest ip address\]:3000/config to configure it:
 
+For Compreface
+```
+mqtt:
+  host: 192.168.50.178
+
+frigate:
+  url: http://192.168.50.178:5000
+
+detectors:
+  compreface:
+    url: http://192.168.50.178:8000
+    key: <API-key from CompreFace>
+```
+
+For Deepstack
 ```
 mqtt:
   host: 192.168.50.178
